@@ -2,7 +2,6 @@
 ![Static Badge](https://img.shields.io/badge/-Raspberry_Pi_Pico-lightcyan?style=for-the-badge&logo=raspberrypi&logoColor=lightcyan&labelColor=darkcyan)
 ![Static Badge](https://img.shields.io/badge/C%2B%2B-lightcyan?style=for-the-badge&logo=cplusplus&logoColor=lightcyan&labelColor=darkcyan)
 
-
 This is a GUI based operating system for the Raspberry Pi Pico made by an 8th grader.  
 This operating system is based on the JOS 1x project (`github.com/literal-object-variable/jos`)
 
@@ -48,9 +47,11 @@ This operating system is based on the JOS 1x project (`github.com/literal-object
 - 1 SD card holder (OPTIONAL)
 - 1 Passive Buzzer (OPTIONAL)
 
-### Step 0: Wiring
-![Static Badge](https://img.shields.io/badge/Expansion_Required-red?style=for-the-badge)
+### Step 0: Wiring Diagram
+<!-- ADD A SCHEMATIC DIAGRAM-->
 ```
+MODULE PIN        PI PICO DIGITAL PIN
+-------------------------------------
 SSD1306 SDA       4
 SSD1306 SCL       5
 DS1307  SDA       4  [RTC OPTIONAL]
@@ -66,7 +67,7 @@ SD      MOSI      19 [SD OPTIONAL]
 BUZZER            20 [BUZZER OPTIONAL]
 DHT               21 [DHT OPTIONAL]
 ```
-### Step 1: Install the Arduino-Pico core by Earle Philhower:
+### Step 1: Install the Arduino-Pico core by Earle Philhower
 *Source: https://github.com/earlephilhower/arduino-pico*
 
 Open up the Arduino IDE and go to **File --> Preferences**.  
